@@ -1,4 +1,4 @@
-Фибоначчи:
+Fibonacci numbers:
 ```
 [
 
